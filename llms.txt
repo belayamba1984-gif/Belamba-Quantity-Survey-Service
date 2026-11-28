@@ -33,4 +33,8 @@ The site is a single page. Its sections are Web Cover Page, Home, Professional B
 - Time zone: East Africa Time (GMT+3)
 - Response time: replies to every inquiry within 24 hours
 
-Site: https://belamba--global-client-service.pages.dev/
+## Links
+
+- [Belamba website](https://belamba--global-client-service.pages.dev/): the single-page site with services, pricing, samples and contact
+- [Sitemap](https://belamba--global-client-service.pages.dev/sitemap.xml): list of site pages
+- [Email Belamba](mailto:belayamba1984@gmail.com): send drawings or ask for a quotation
