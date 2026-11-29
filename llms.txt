@@ -35,6 +35,6 @@ The site is a single page. Its sections are Web Cover Page, Home, Professional B
 
 ## Links
 
-- [Belamba website](https://belamba--global-client-service.pages.dev/): the single-page site with services, pricing, samples and contact
-- [Sitemap](https://belamba--global-client-service.pages.dev/sitemap.xml): list of site pages
+- [Belamba website](https://belamba-quantity-survey-service.pages.dev/): the single-page site with services, pricing, samples and contact
+- [Sitemap](https://belamba-quantity-survey-service.pages.dev/sitemap.xml): list of site pages
 - [Email Belamba](mailto:belayamba1984@gmail.com): send drawings or ask for a quotation
