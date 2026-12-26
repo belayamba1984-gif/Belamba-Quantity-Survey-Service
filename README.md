@@ -6,8 +6,7 @@ This website is designed to promote the quantity surveying and cost management s
 •Rebar & Bar Bending Schedules (BBS)
 •5D BIM Quantity Takeoffs from Your Ifc or drawings
 •Subcontractor Trade Takeoffs
-•Insurance Repair BOQs                       
-Contact                                         
-belayamba1984@gmail.com                    
-Visit My Website                            
-https://belayamba1984-gif.github.io/Belamba-Quantity-Survey-Service/
+•Insurance Repair BOQs                        
+Contact                                     
+belayamba1984@gmail.com                        
+Visit My Website                                
