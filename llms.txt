@@ -11,29 +11,31 @@ The site is a single page. Its sections are Web Cover Page, Home, Professional B
 - Bar Bending Schedule (BBS): bar marks, diameters, shapes, cutting lengths and total steel, where the structural drawings give enough reinforcement detail.
 - 5D BIM quantity extraction: volumes, areas and element counts from a sufficiently detailed IFC model, delivered as CSV or Excel.
 - Subcontractor trade takeoffs: quantity schedules for a single trade, for tendering or subcontract pricing.
+- Wood-frame takeoffs for US homes: framing and lumber only, or a full-house BOQ and takeoff.
 - Insurance repair BOQs: itemised repair quantities and estimates from photos, damage reports, drawings or models.
-- Complete, large and long-term projects: from a single house to a multi-storey building, including several tenders at once, budget estimates before a build, several projects for one client, and backlogs of architectural and structural drawings for future builds. Each project is priced by its size and scope using the guide prices. Budget estimates (summary quantities for early cost planning) cost about half of the full BOQ price for the same building size, from $175 to $325 for G+2 to G+4. Sending 5 or more projects together gets 10% off the total.
+
+Takeoffs can follow CSI MasterFormat, RICS NRM, CIQS or DIN 276, in metric or imperial units.
 
 ## Pricing and terms
 
 - Guide prices are given in US dollars on the Pricing section. The final scope, fee and delivery time are confirmed by email after the project information is reviewed.
-- Within each range of the building price table, the number of drawing sheets sets the price: up to 20 sheets is the lower third, 21 to 60 sheets the middle third, and more than 60 sheets the upper third of the range.
 - First-order offer: 50% off the prices in the tables, for projects priced at $600 or more; other arrangements can be discussed. Terms are confirmed in writing before work starts.
+- Multi-project discount: 10% off the total when 5 or more projects are sent together.
 - Payment stages: 30% upfront when the service agreement is signed, 30% at an agreed progress milestone, 40% when the work is complete.
 
 ## How to work with Belamba
 
 1. Email the drawings (PDF) or an IFC model to belayamba1984@gmail.com. For large files, upload them to Google Drive or Dropbox and share them directly with belayamba1984@gmail.com (general access: Restricted).
-2. Include the project location, scope and any specifications.
+2. Include the project location, scope and any specifications, plus your company profile and business LinkedIn page.
 3. Receive a quotation and delivery time by email.
-4. Sign the service agreement and NDA, receive the Payoneer payment details, and pay the 30% upfront; the work starts once it is received.
+4. Sign the service agreement and NDA. Work starts once the 30% upfront payment is received.
 
 ## Contact
 
 - Email: belayamba1984@gmail.com
 - Location: Addis Ababa, Ethiopia
 - Time zone: East Africa Time (GMT+3)
-- Response time: replies to every inquiry within 24 hours
+- Response time: price and delivery time usually within 1 business day (Monday to Saturday)
 
 ## Links
 
